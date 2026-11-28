@@ -1,0 +1,218 @@
+﻿@model CalculadoraMVC.Models.Calculadora
+
+@{
+    ViewData["Title"] = "Calculadora";
+}
+
+<div class="win-calc-shell mx-auto my-3">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h5 class="mb-0 fw-semibold">Estándar — Operaciones básicas</h5>
+        <span class="badge bg-secondary">+, -, x, /</span>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.MensajeError))
+    {
+        <div class="alert alert-warning alert-dismissible fade show py-2" role="alert">
+            <strong>Advertencia:</strong> @Model.MensajeError
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <div class="row g-3">
+        <!-- Columna izquierda: Pantalla y botonera tipo Windows -->
+        <div class="col-md-7">
+            <form id="calcForm" asp-action="Index" method="post">
+                <!-- Campos ocultos enlazados al modelo UML -->
+                <input type="hidden" id="Numero1" name="Numero1" value="@Model.Numero1" />
+                <input type="hidden" id="Numero2" name="Numero2" value="@Model.Numero2" />
+                <input type="hidden" id="Operacion" name="Operacion" value="@Model.Operacion" />
+
+                <div class="win-display-box">
+                    <div id="exprPreview" class="win-expr">
+                        @(Model.Resultado.HasValue ? $"{Model.Numero1} {ObtenerSimbolo(Model.Operacion)} {Model.Numero2} =" : "")
+                    </div>
+                    <input type="text"
+                           id="pantalla"
+                           class="win-main-screen"
+                           value="@(Model.Resultado.HasValue ? Model.Resultado.Value.ToString() : "0")"
+                           autocomplete="off" />
+                </div>
+
+                <div class="win-grid">
+                    <!-- Fila 1: AC y operaciones básicas -->
+                    <button type="submit" name="accion" value="AC" class="win-btn win-btn-ac" formnovalidate>AC</button>
+                    <button type="button" class="win-btn win-btn-op" data-op="Dividir" data-sym="/">/</button>
+                    <button type="button" class="win-btn win-btn-op" data-op="Multiplicar" data-sym="x">x</button>
+                    <button type="button" class="win-btn win-btn-op" data-op="Restar" data-sym="-">-</button>
+
+                    <!-- Fila 2: 7, 8, 9, + -->
+                    <button type="button" class="win-btn win-btn-num" data-digit="7">7</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit="8">8</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit="9">9</button>
+                    <button type="button" class="win-btn win-btn-op" data-op="Sumar" data-sym="+">+</button>
+
+                    <!-- Fila 3: 4, 5, 6, limpiar entrada actual (CE) -->
+                    <button type="button" class="win-btn win-btn-num" data-digit="4">4</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit="5">5</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit="6">6</button>
+                    <button type="button" id="btnBackspace" class="win-btn win-btn-op" title="Borrar último dígito">⌫</button>
+
+                    <!-- Fila 4: 1, 2, 3, = -->
+                    <button type="button" class="win-btn win-btn-num" data-digit="1">1</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit="2">2</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit="3">3</button>
+                    <button type="submit" name="accion" value="Calcular" id="btnIgual" class="win-btn win-btn-eq">=</button>
+
+                    <!-- Fila 5: 0 (ocupa 2 columnas) y punto decimal -->
+                    <button type="button" class="win-btn win-btn-num" data-digit="0" style="grid-column: span 2;">0</button>
+                    <button type="button" class="win-btn win-btn-num" data-digit=".">.</button>
+                    <button type="button" id="btnClearEntry" class="win-btn win-btn-op">CE</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Columna derecha: Historial y Exportar a CSV -->
+        <div class="col-md-5">
+            <div class="win-history-panel d-flex flex-column justify-content-between">
+                <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="mb-0 fw-semibold">Historial</h6>
+                        <form asp-action="ExportarCsv" method="post" class="m-0">
+                            <button type="submit" class="btn btn-outline-info btn-sm" @(Model.Historial.Count == 0 ? "disabled" : "")>
+                                Exportar a CSV
+                            </button>
+                        </form>
+                    </div>
+
+                    @if (Model.Historial.Count > 0)
+                    {
+                        <div class="d-flex flex-column gap-2" style="max-height: 290px; overflow-y: auto;">
+                            @foreach (var item in Model.Historial)
+                            {
+                                <div class="p-2 rounded win-history-item">@item</div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-secondary small mb-0">No hay operaciones registradas aún.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    private string ObtenerSimbolo(string operacion) => operacion switch
+    {
+        "Sumar" => "+",
+        "Restar" => "-",
+        "Multiplicar" => "x",
+        "Dividir" => "/",
+        _ => "+"
+    };
+}
+
+@section Scripts {
+    <script>
+        (function () {
+            const pantalla = document.getElementById("pantalla");
+            const exprPreview = document.getElementById("exprPreview");
+            const inputNum1 = document.getElementById("Numero1");
+            const inputNum2 = document.getElementById("Numero2");
+            const inputOp = document.getElementById("Operacion");
+            const form = document.getElementById("calcForm");
+
+            let primerNumero = "";
+            let operadorActual = "";
+            let simboloActual = "";
+            let escribiendoSegundo = false;
+            let recienCalculado = @((Model.Resultado.HasValue || !string.IsNullOrEmpty(Model.MensajeError)) ? "true" : "false");
+
+            function limpiarResaltadoOp() {
+                document.querySelectorAll(".win-btn-op[data-op]").forEach(btn => btn.classList.remove("active-op"));
+            }
+
+            // Dígitos y punto decimal
+            document.querySelectorAll("[data-digit]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const digito = btn.getAttribute("data-digit");
+
+                    if (recienCalculado && !escribiendoSegundo) {
+                        pantalla.value = digito === "." ? "0." : digito;
+                        primerNumero = "";
+                        operadorActual = "";
+                        simboloActual = "";
+                        exprPreview.textContent = "";
+                        recienCalculado = false;
+                        limpiarResaltadoOp();
+                        return;
+                    }
+
+                    if (escribiendoSegundo) {
+                        pantalla.value = digito === "." ? "0." : digito;
+                        escribiendoSegundo = false;
+                        return;
+                    }
+
+                    if (digito === "." && pantalla.value.includes(".")) return;
+
+                    if (pantalla.value === "0" && digito !== ".") {
+                        pantalla.value = digito;
+                    } else {
+                        pantalla.value += digito;
+                    }
+                });
+            });
+
+            // Operadores básicos: Sumar, Restar, Multiplicar, Dividir
+            document.querySelectorAll(".win-btn-op[data-op]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    primerNumero = pantalla.value || "0";
+                    operadorActual = btn.getAttribute("data-op");
+                    simboloActual = btn.getAttribute("data-sym");
+                    escribiendoSegundo = true;
+                    recienCalculado = false;
+
+                    limpiarResaltadoOp();
+                    btn.classList.add("active-op");
+                    exprPreview.textContent = `${primerNumero} ${simboloActual}`;
+                });
+            });
+
+            // Retroceso (⌫)
+            document.getElementById("btnBackspace").addEventListener("click", () => {
+                if (pantalla.value.length > 1) {
+                    pantalla.value = pantalla.value.slice(0, -1);
+                } else {
+                    pantalla.value = "0";
+                }
+            });
+
+            // Limpiar entrada actual (CE)
+            document.getElementById("btnClearEntry").addEventListener("click", () => {
+                pantalla.value = "0";
+            });
+
+            // Preparar Numero1, Numero2 y Operacion antes de enviar al servidor
+            form.addEventListener("submit", (e) => {
+                const submitter = e.submitter;
+                if (submitter && submitter.value === "AC") {
+                    return; // Deja que el controlador limpie sesión e inputs
+                }
+
+                const valorActual = pantalla.value || "0";
+
+                if (!operadorActual) {
+                    primerNumero = primerNumero || valorActual;
+                    operadorActual = inputOp.value || "Sumar";
+                }
+
+                inputNum1.value = primerNumero || "0";
+                inputNum2.value = valorActual;
+                inputOp.value = operadorActual;
+            });
+        })();
+    </script>
+}

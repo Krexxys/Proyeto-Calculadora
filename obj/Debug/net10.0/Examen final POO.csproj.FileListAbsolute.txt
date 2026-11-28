@@ -1,0 +1,97 @@
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\appsettings.Development.json
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\appsettings.json
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.staticwebassets.runtime.json
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.staticwebassets.endpoints.json
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.exe
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.deps.json
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.runtimeconfig.json
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.dll
+C:\Proyectos\Examen final POO\Calculadora MVC\bin\Debug\net10.0\Examen final POO.pdb
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.AssemblyInfoInputs.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.AssemblyInfo.cs
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.csproj.CoreCompileInputs.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.MvcApplicationPartsAssemblyInfo.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.RazorAssemblyInfo.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.RazorAssemblyInfo.cs
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\scopedcss\bundle\Examen final POO.styles.css
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\scopedcss\projectbundle\Examen final POO.bundle.scp.css
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\a80b2z31hx-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\rkvuaxiwb3-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\37hwq1bhyx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\2k1bjjn424-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\481iifby6o-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\lc2rhlznly-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\ekkj8sudnw-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\dbbo21v4tl-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\qllfu3owrk-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\3nmyr6qstu-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\dxevfxf5gq-{0}-ub07r2b239-ub07r2b239.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\89rjiphb99-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\8omoey4l0x-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\ibvbk1kues-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\g765sxbpyr-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\r3dlzv2wxr-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\vrccsrz4i7-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\6r80iledjq-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\zp7dsp9jad-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\te86yj81di-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\mpoy7kado0-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\yszivzjna8-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\w78wl9gk3o-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\8anpcpuy7l-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\9l02nj4ell-{0}-06098lyss8-06098lyss8.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\m81ke7b7q7-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\8cukq3l5yt-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\y2dcfaqbqw-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\upvwwnysm9-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\dfuqtpclif-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\3r8mjr8z1l-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\fpstpz42vq-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\6f2kqizg4g-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\zc0n9pelha-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\uoig0fanj8-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\pm77804k22-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\4fwcvara80-{0}-493y06b0oq-493y06b0oq.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\xlfxbeuzyh-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\35899iolcb-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\fwh0dwyw8s-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\tei2khy49e-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\rk72m338nx-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\de0rfbspbr-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\5fb9qupgr7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\vpn3r3y9hf-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\vhryvnk6wk-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\7jy7huikok-{0}-47otxtyo56-47otxtyo56.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\zoghcz948o-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\vbaznfctum-{0}-356vix0kms-356vix0kms.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\3q700wcxd7-{0}-83jwlth58m-83jwlth58m.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\3es3mfab8p-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\9vz4sj633v-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\2j0b7o8i6y-{0}-ag7o75518u-ag7o75518u.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\2jnwcyw2xk-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\s509q0hybu-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\uydul94lyg-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\2zuuehrpv4-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\z6h44tm2nl-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\9kaao7sefj-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\eoubncctz1-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\aekjqfkmic-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\xr7heqyys3-{0}-t8f3estpu3-t8f3estpu3.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\jsr1ksepss-{0}-t8f3estpu3-t8f3estpu3.gz
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\staticwebassets.build.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\staticwebassets.development.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\swae.build.ex.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.dll
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\refint\Examen final POO.dll
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.pdb
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\Examen final POO.genruntimeconfig.cache
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\ref\Examen final POO.dll
+C:\Proyectos\Examen final POO\Calculadora MVC\obj\Debug\net10.0\compressed\8pl4sfyso1-{0}-7l04tixwq7-7l04tixwq7.gz
